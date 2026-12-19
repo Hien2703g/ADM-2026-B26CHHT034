@@ -1,0 +1,227 @@
+{
+  "os": "Windows 10 (10.0.26300)",
+  "cpu_logical_cores": 22,
+  "workload_rows_input": 5000000,
+  "workload_rows_filtered": 4000000,
+  "repeats_per_config": 5,
+  "warmup_runs_per_config": 1,
+  "shuffle_partitions": 4,
+  "results_match": true,
+  "speedup_local1_over_local2": 0.621,
+  "median_time_reduction_pct": -61.08,
+  "ram_note": "mem_before/mem_after la RAM trong cua toan he thong (MB), khong phai rieng heap JVM Spark.",
+  "configs": [
+    {
+      "master": "local[1]",
+      "threads": 1,
+      "spark_version": "3.5.10",
+      "python_version": "3.11.4",
+      "n_rows_input": 5000000,
+      "n_rows_filtered": 4000000,
+      "input_partitions": 1,
+      "shuffle_partitions": 4,
+      "default_parallelism": 1,
+      "session_init_sec": 2.9626,
+      "warmup_sec": 1.2918,
+      "run_times_sec": [
+        0.2999,
+        0.2364,
+        0.2366,
+        0.21,
+        0.1717
+      ],
+      "min_sec": 0.1717,
+      "median_sec": 0.2364,
+      "mean_sec": 0.2309,
+      "max_sec": 0.2999,
+      "mem_before": {
+        "total_ram_mb": 32189.4,
+        "avail_ram_mb": 17240.7,
+        "memory_load_pct": 46
+      },
+      "mem_after": {
+        "total_ram_mb": 32189.4,
+        "avail_ram_mb": 16651.4,
+        "memory_load_pct": 48
+      },
+      "groups": [
+        {
+          "group_id": 0,
+          "n": 400000,
+          "avg_val": 59.5,
+          "std_val": 23.0922,
+          "sum_val": 23800000.0
+        },
+        {
+          "group_id": 1,
+          "n": 400000,
+          "avg_val": 60.2,
+          "std_val": 23.0922,
+          "sum_val": 24080000.0
+        },
+        {
+          "group_id": 2,
+          "n": 400000,
+          "avg_val": 59.9,
+          "std_val": 23.0922,
+          "sum_val": 23960000.0
+        },
+        {
+          "group_id": 3,
+          "n": 400000,
+          "avg_val": 59.6,
+          "std_val": 23.0922,
+          "sum_val": 23840000.0
+        },
+        {
+          "group_id": 4,
+          "n": 400000,
+          "avg_val": 60.3,
+          "std_val": 23.0922,
+          "sum_val": 24120000.0
+        },
+        {
+          "group_id": 5,
+          "n": 400000,
+          "avg_val": 60.0,
+          "std_val": 23.0922,
+          "sum_val": 24000000.0
+        },
+        {
+          "group_id": 6,
+          "n": 400000,
+          "avg_val": 59.7,
+          "std_val": 23.0922,
+          "sum_val": 23880000.0
+        },
+        {
+          "group_id": 7,
+          "n": 400000,
+          "avg_val": 60.4,
+          "std_val": 23.0922,
+          "sum_val": 24160000.0
+        },
+        {
+          "group_id": 8,
+          "n": 400000,
+          "avg_val": 60.1,
+          "std_val": 23.0922,
+          "sum_val": 24040000.0
+        },
+        {
+          "group_id": 9,
+          "n": 400000,
+          "avg_val": 59.8,
+          "std_val": 23.0922,
+          "sum_val": 23920000.0
+        }
+      ]
+    },
+    {
+      "master": "local[2]",
+      "threads": 2,
+      "spark_version": "3.5.10",
+      "python_version": "3.11.4",
+      "n_rows_input": 5000000,
+      "n_rows_filtered": 4000000,
+      "input_partitions": 2,
+      "shuffle_partitions": 4,
+      "default_parallelism": 2,
+      "session_init_sec": 2.7143,
+      "warmup_sec": 1.8768,
+      "run_times_sec": [
+        0.5572,
+        0.2946,
+        0.3808,
+        0.4088,
+        0.262
+      ],
+      "min_sec": 0.262,
+      "median_sec": 0.3808,
+      "mean_sec": 0.3807,
+      "max_sec": 0.5572,
+      "mem_before": {
+        "total_ram_mb": 32189.4,
+        "avail_ram_mb": 17215.3,
+        "memory_load_pct": 46
+      },
+      "mem_after": {
+        "total_ram_mb": 32189.4,
+        "avail_ram_mb": 16668.0,
+        "memory_load_pct": 48
+      },
+      "groups": [
+        {
+          "group_id": 0,
+          "n": 400000,
+          "avg_val": 59.5,
+          "std_val": 23.0922,
+          "sum_val": 23800000.0
+        },
+        {
+          "group_id": 1,
+          "n": 400000,
+          "avg_val": 60.2,
+          "std_val": 23.0922,
+          "sum_val": 24080000.0
+        },
+        {
+          "group_id": 2,
+          "n": 400000,
+          "avg_val": 59.9,
+          "std_val": 23.0922,
+          "sum_val": 23960000.0
+        },
+        {
+          "group_id": 3,
+          "n": 400000,
+          "avg_val": 59.6,
+          "std_val": 23.0922,
+          "sum_val": 23840000.0
+        },
+        {
+          "group_id": 4,
+          "n": 400000,
+          "avg_val": 60.3,
+          "std_val": 23.0922,
+          "sum_val": 24120000.0
+        },
+        {
+          "group_id": 5,
+          "n": 400000,
+          "avg_val": 60.0,
+          "std_val": 23.0922,
+          "sum_val": 24000000.0
+        },
+        {
+          "group_id": 6,
+          "n": 400000,
+          "avg_val": 59.7,
+          "std_val": 23.0922,
+          "sum_val": 23880000.0
+        },
+        {
+          "group_id": 7,
+          "n": 400000,
+          "avg_val": 60.4,
+          "std_val": 23.0922,
+          "sum_val": 24160000.0
+        },
+        {
+          "group_id": 8,
+          "n": 400000,
+          "avg_val": 60.1,
+          "std_val": 23.0922,
+          "sum_val": 24040000.0
+        },
+        {
+          "group_id": 9,
+          "n": 400000,
+          "avg_val": 59.8,
+          "std_val": 23.0922,
+          "sum_val": 23920000.0
+        }
+      ]
+    }
+  ]
+}

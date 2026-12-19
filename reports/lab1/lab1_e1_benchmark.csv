@@ -1,0 +1,3 @@
+master,threads,input_partitions,shuffle_partitions,default_parallelism,session_init_sec,warmup_sec,run_times_sec,min_sec,median_sec,mean_sec,max_sec,avail_ram_before_mb,avail_ram_after_mb,rows_filtered
+local[1],1,1,4,1,2.9626,1.2918,0.2999;0.2364;0.2366;0.21;0.1717,0.1717,0.2364,0.2309,0.2999,17240.7,16651.4,4000000
+local[2],2,2,4,2,2.7143,1.8768,0.5572;0.2946;0.3808;0.4088;0.262,0.262,0.3808,0.3807,0.5572,17215.3,16668.0,4000000

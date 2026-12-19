@@ -1,0 +1,278 @@
+{
+  "question": "Thong ke cnt (avg/min/max/sum) va temp trung binh theo gio (hr=0..23) vao ngay lam viec (workingday == 1)",
+  "data_path": "data/raw/hour.csv",
+  "total_rows_csv": 17544,
+  "workingday_rows": 12456,
+  "n_hours": 24,
+  "peak_hour": {
+    "hr": 18,
+    "n_records": 519,
+    "sum_cnt": 134413,
+    "avg_cnt": 258.9846,
+    "min_cnt": 137,
+    "max_cnt": 370,
+    "avg_temp": 0.4967
+  },
+  "lowest_hour": {
+    "hr": 5,
+    "n_records": 519,
+    "sum_cnt": 36847,
+    "avg_cnt": 70.9961,
+    "min_cnt": 1,
+    "max_cnt": 175,
+    "avg_temp": 0.5021
+  },
+  "verified_all_24_hours_pandas": true,
+  "max_raw_diff_avg_cnt": 0.0,
+  "max_raw_diff_avg_temp": 0.0,
+  "manual_csv_checks": [
+    {
+      "hr": 18,
+      "spark_n": 519,
+      "pandas_n": 519,
+      "csv_sum_cnt": 134413,
+      "csv_formula": "134413 / 519 = 258.9846",
+      "spark_avg_cnt": 258.9846,
+      "pandas_avg_cnt": 258.9846,
+      "raw_abs_diff": 0.0
+    },
+    {
+      "hr": 17,
+      "spark_n": 519,
+      "pandas_n": 519,
+      "csv_sum_cnt": 134106,
+      "csv_formula": "134106 / 519 = 258.3931",
+      "spark_avg_cnt": 258.3931,
+      "pandas_avg_cnt": 258.3931,
+      "raw_abs_diff": 0.0
+    },
+    {
+      "hr": 5,
+      "spark_n": 519,
+      "pandas_n": 519,
+      "csv_sum_cnt": 36847,
+      "csv_formula": "36847 / 519 = 70.9961",
+      "spark_avg_cnt": 70.9961,
+      "pandas_avg_cnt": 70.9961,
+      "raw_abs_diff": 0.0
+    }
+  ],
+  "rows_ordered_by_avg_cnt_desc": [
+    {
+      "hr": 18,
+      "n_records": 519,
+      "sum_cnt": 134413,
+      "avg_cnt": 258.9846,
+      "min_cnt": 137,
+      "max_cnt": 370,
+      "avg_temp": 0.4967
+    },
+    {
+      "hr": 17,
+      "n_records": 519,
+      "sum_cnt": 134106,
+      "avg_cnt": 258.3931,
+      "min_cnt": 135,
+      "max_cnt": 388,
+      "avg_temp": 0.4986
+    },
+    {
+      "hr": 7,
+      "n_records": 519,
+      "sum_cnt": 133856,
+      "avg_cnt": 257.9114,
+      "min_cnt": 129,
+      "max_cnt": 363,
+      "avg_temp": 0.4953
+    },
+    {
+      "hr": 8,
+      "n_records": 519,
+      "sum_cnt": 133294,
+      "avg_cnt": 256.8285,
+      "min_cnt": 158,
+      "max_cnt": 347,
+      "avg_temp": 0.5038
+    },
+    {
+      "hr": 13,
+      "n_records": 519,
+      "sum_cnt": 85213,
+      "avg_cnt": 164.1869,
+      "min_cnt": 63,
+      "max_cnt": 266,
+      "avg_temp": 0.5024
+    },
+    {
+      "hr": 9,
+      "n_records": 519,
+      "sum_cnt": 84828,
+      "avg_cnt": 163.4451,
+      "min_cnt": 62,
+      "max_cnt": 264,
+      "avg_temp": 0.5007
+    },
+    {
+      "hr": 20,
+      "n_records": 519,
+      "sum_cnt": 84583,
+      "avg_cnt": 162.973,
+      "min_cnt": 62,
+      "max_cnt": 262,
+      "avg_temp": 0.501
+    },
+    {
+      "hr": 10,
+      "n_records": 519,
+      "sum_cnt": 84425,
+      "avg_cnt": 162.6686,
+      "min_cnt": 59,
+      "max_cnt": 283,
+      "avg_temp": 0.4993
+    },
+    {
+      "hr": 14,
+      "n_records": 519,
+      "sum_cnt": 84161,
+      "avg_cnt": 162.1599,
+      "min_cnt": 52,
+      "max_cnt": 271,
+      "avg_temp": 0.4971
+    },
+    {
+      "hr": 12,
+      "n_records": 519,
+      "sum_cnt": 83942,
+      "avg_cnt": 161.738,
+      "min_cnt": 56,
+      "max_cnt": 255,
+      "avg_temp": 0.4958
+    },
+    {
+      "hr": 19,
+      "n_records": 519,
+      "sum_cnt": 83605,
+      "avg_cnt": 161.0886,
+      "min_cnt": 33,
+      "max_cnt": 254,
+      "avg_temp": 0.4974
+    },
+    {
+      "hr": 15,
+      "n_records": 519,
+      "sum_cnt": 83480,
+      "avg_cnt": 160.8478,
+      "min_cnt": 41,
+      "max_cnt": 271,
+      "avg_temp": 0.5021
+    },
+    {
+      "hr": 16,
+      "n_records": 519,
+      "sum_cnt": 83364,
+      "avg_cnt": 160.6243,
+      "min_cnt": 58,
+      "max_cnt": 261,
+      "avg_temp": 0.5021
+    },
+    {
+      "hr": 11,
+      "n_records": 519,
+      "sum_cnt": 83193,
+      "avg_cnt": 160.2948,
+      "min_cnt": 55,
+      "max_cnt": 260,
+      "avg_temp": 0.4969
+    },
+    {
+      "hr": 22,
+      "n_records": 519,
+      "sum_cnt": 38702,
+      "avg_cnt": 74.5703,
+      "min_cnt": 1,
+      "max_cnt": 169,
+      "avg_temp": 0.4929
+    },
+    {
+      "hr": 0,
+      "n_records": 519,
+      "sum_cnt": 38482,
+      "avg_cnt": 74.1464,
+      "min_cnt": 1,
+      "max_cnt": 176,
+      "avg_temp": 0.5022
+    },
+    {
+      "hr": 4,
+      "n_records": 519,
+      "sum_cnt": 38402,
+      "avg_cnt": 73.9923,
+      "min_cnt": 1,
+      "max_cnt": 184,
+      "avg_temp": 0.4971
+    },
+    {
+      "hr": 6,
+      "n_records": 519,
+      "sum_cnt": 38233,
+      "avg_cnt": 73.6667,
+      "min_cnt": 1,
+      "max_cnt": 176,
+      "avg_temp": 0.5003
+    },
+    {
+      "hr": 2,
+      "n_records": 519,
+      "sum_cnt": 38112,
+      "avg_cnt": 73.4335,
+      "min_cnt": 1,
+      "max_cnt": 190,
+      "avg_temp": 0.5003
+    },
+    {
+      "hr": 1,
+      "n_records": 519,
+      "sum_cnt": 37622,
+      "avg_cnt": 72.4894,
+      "min_cnt": 1,
+      "max_cnt": 167,
+      "avg_temp": 0.5004
+    },
+    {
+      "hr": 21,
+      "n_records": 519,
+      "sum_cnt": 37466,
+      "avg_cnt": 72.1888,
+      "min_cnt": 1,
+      "max_cnt": 171,
+      "avg_temp": 0.4957
+    },
+    {
+      "hr": 23,
+      "n_records": 519,
+      "sum_cnt": 37422,
+      "avg_cnt": 72.104,
+      "min_cnt": 1,
+      "max_cnt": 160,
+      "avg_temp": 0.4968
+    },
+    {
+      "hr": 3,
+      "n_records": 519,
+      "sum_cnt": 37285,
+      "avg_cnt": 71.8401,
+      "min_cnt": 1,
+      "max_cnt": 203,
+      "avg_temp": 0.5015
+    },
+    {
+      "hr": 5,
+      "n_records": 519,
+      "sum_cnt": 36847,
+      "avg_cnt": 70.9961,
+      "min_cnt": 1,
+      "max_cnt": 175,
+      "avg_temp": 0.5021
+    }
+  ]
+}
